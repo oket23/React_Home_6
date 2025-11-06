@@ -1,10 +1,11 @@
 import FlexLayout from "./ui/flex-layout/FlexLayout.tsx";
+import AuthorizationForm from "./components/authorization-form/AuthorizationForm.tsx";
 
 function App() {
 
     return (
         <FlexLayout>
-            <h1>Hello developer!</h1>
+            <AuthorizationForm/>
         </FlexLayout>
     )
 }
